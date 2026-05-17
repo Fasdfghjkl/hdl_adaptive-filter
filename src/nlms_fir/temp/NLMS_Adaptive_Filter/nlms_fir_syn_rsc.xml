@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="nlms_fir" Register="1229" Alu="353" Lut="857" MULTALU27X18="1" MULT27X36="2" Bsram="5" T_Register="1229(1229)" T_Alu="353(353)" T_Lut="857(857)" T_MULTALU27X18="1(1)" T_MULT27X36="2(2)" T_Bsram="5(5)"/>

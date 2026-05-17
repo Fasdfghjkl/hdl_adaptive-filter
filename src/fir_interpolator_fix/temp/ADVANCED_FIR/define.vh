@@ -1,0 +1,2 @@
+`define MODULE_NAME fir_interpolator_fix
+`define fir_type_interpolator

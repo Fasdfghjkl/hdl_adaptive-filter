@@ -1,0 +1,24 @@
+[General]
+ipc_version=4
+file=fir_interpolator_5k
+module=fir_interpolator_5k
+target_device=gw5ast138c-007
+type=ad_fir
+version=1.0
+
+[Config]
+CHANNEL_N=1
+COEFFICIENT_FILE=../user/lp5000_coeff.dat
+COEFFWIDTH=16
+Coefficient_Reload=false
+Decimator_Factor=2
+FACTOR_NUMBER=2
+FIR_FILTER_TYPE=fir singlerate
+Hilbert-I=false
+IDATAWIDTH=16
+Interpolator_Factor=2
+LANG=0
+ODATAWIDTH=31
+Synthesis_tool=GowinSynthesis
+TAPS_NUMBER=64
+TDM_VALUE=1

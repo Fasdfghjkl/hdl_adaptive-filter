@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="fir_interpolator_5k" Register="8439" Alu="2928" Lut="155" MULTALU27X18="64" Bsram="1" T_Register="8439(8439)" T_Alu="2928(2928)" T_Lut="155(155)" T_MULTALU27X18="64(64)" T_Bsram="1(1)"/>
